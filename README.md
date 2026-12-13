@@ -1,4 +1,7 @@
 # Detecting-steganography-with-tools-like-StegExpose-analyzing-file-signatures
+## NAME: ABHEEK.A
+## REG NO:21222410001
+
 ## AIM:
 To detect hidden data using steganography detection tools like StegExpose and analyze file signatures for authenticity and manipulation.
 ## Requirements:
@@ -46,6 +49,3 @@ java -jar StegExpose.jar suspect.jpg
 ```
 ## OUTPUT:
 List of Images with Steganography Detection Scores and File Signature Details
-
-## RESULT:
-Hidden data was successfully detected and file signatures were analyzed for irregularities.
